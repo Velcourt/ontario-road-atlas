@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Ontario Road Atlas 2027" xmlns="http://www.topografix.com/GPX/1/1"><metadata><name>Bruce Peninsula</name><desc>Contains information licensed under the Open Government Licence - Ontario.</desc></metadata>
+<wpt lat="44.52700" lon="-80.93400"><name>Inglis Falls</name></wpt>
+<wpt lat="44.74100" lon="-81.14000"><name>Wiarton</name></wpt>
+<wpt lat="44.99050" lon="-81.25120"><name>Lion’s Head</name></wpt>
+<wpt lat="45.19200" lon="-81.58300"><name>Singing Sands</name></wpt>
+<wpt lat="45.24500" lon="-81.52000"><name>The Grotto</name></wpt>
+<wpt lat="45.25400" lon="-81.66600"><name>Tobermory</name></wpt>
+<trk><name>Bruce Peninsula</name><trkseg>
+<trkpt lat="44.52177" lon="-80.93477"/>
+<trkpt lat="44.52365" lon="-80.91791"/>
+<trkpt lat="44.56947" lon="-80.92836"/>
+<trkpt lat="44.56678" lon="-80.95183"/>
+<trkpt lat="44.56705" lon="-80.95414"/>
+<trkpt lat="44.56613" lon="-80.96172"/>
+<trkpt lat="44.56565" lon="-80.96252"/>
+<trkpt lat="44.56260" lon="-80.96529"/>
+<trkpt lat="44.56194" lon="-80.96631"/>
+<trkpt lat="44.55769" lon="-80.97702"/>
+<trkpt lat="44.55731" lon="-80.97845"/>
+<trkpt lat="44.55733" lon="-80.98108"/>
+<trkpt lat="44.55860" lon="-80.98766"/>
+<trkpt lat="44.55894" lon="-80.99083"/>
+<trkpt lat="44.57211" lon="-80.99369"/>
+<trkpt lat="44.57306" lon="-80.99420"/>
+<trkpt lat="44.57382" lon="-80.99521"/>
+<trkpt lat="44.61154" lon="-81.07843"/>
+<trkpt lat="44.61212" lon="-81.07941"/>
+<trkpt lat="44.61434" lon="-81.08156"/>
+<trkpt lat="44.61463" lon="-81.08298"/>
+<trkpt lat="44.61442" lon="-81.08469"/>
+<trkpt lat="44.61476" lon="-81.08575"/>
+<trkpt lat="44.62329" lon="-81.10525"/>
+<trkpt lat="44.62608" lon="-81.11095"/>
+<trkpt lat="44.63351" lon="-81.12779"/>
+<trkpt lat="44.63385" lon="-81.12962"/>
+<trkpt lat="44.63374" lon="-81.13280"/>
+<trkpt lat="44.63404" lon="-81.13333"/>
+<trkpt lat="44.71643" lon="-81.13913"/>
+<trkpt lat="44.76299" lon="-81.14211"/>
+<trkpt lat="44.76987" lon="-81.14280"/>
+<trkpt lat="44.77175" lon="-81.14472"/>
+<trkpt lat="44.77220" lon="-81.14569"/>
+<trkpt lat="44.77244" lon="-81.14699"/>
+<trkpt lat="44.77108" lon="-81.18122"/>
+<trkpt lat="44.77138" lon="-81.18296"/>
+<trkpt lat="44.77191" lon="-81.18444"/>
+<trkpt lat="44.77281" lon="-81.18589"/>
+<trkpt lat="44.77393" lon="-81.18697"/>
+<trkpt lat="44.83297" lon="-81.21867"/>
+<trkpt lat="44.85332" lon="-81.22821"/>
+<trkpt lat="44.93937" lon="-81.27188"/>
+<trkpt lat="44.95248" lon="-81.27788"/>
+<trkpt lat="44.97185" lon="-81.28760"/>
+<trkpt lat="44.98093" lon="-81.25262"/>
+<trkpt lat="44.98125" lon="-81.25141"/>
+<trkpt lat="44.98609" lon="-81.25390"/>
+<trkpt lat="44.98706" lon="-81.25441"/>
+<trkpt lat="44.98821" lon="-81.25499"/>
+<trkpt lat="44.98706" lon="-81.25441"/>
+<trkpt lat="44.98125" lon="-81.25141"/>
+<trkpt lat="44.97185" lon="-81.28760"/>
+<trkpt lat="45.00619" lon="-81.30537"/>
+<trkpt lat="45.02735" lon="-81.31571"/>
+<trkpt lat="45.02867" lon="-81.31662"/>
+<trkpt lat="45.02985" lon="-81.31786"/>
+<trkpt lat="45.03153" lon="-81.32096"/>
+<trkpt lat="45.04257" lon="-81.35244"/>
+<trkpt lat="45.04369" lon="-81.35483"/>
+<trkpt lat="45.04850" lon="-81.36329"/>
+<trkpt lat="45.06810" lon="-81.41218"/>
+<trkpt lat="45.06916" lon="-81.41426"/>
+<trkpt lat="45.07059" lon="-81.41597"/>
+<trkpt lat="45.09876" lon="-81.44154"/>
+<trkpt lat="45.10036" lon="-81.44258"/>
+<trkpt lat="45.10225" lon="-81.44309"/>
+<trkpt lat="45.10395" lon="-81.44300"/>
+<trkpt lat="45.12542" lon="-81.43752"/>
+<trkpt lat="45.12709" lon="-81.43777"/>
+<trkpt lat="45.12867" lon="-81.43852"/>
+<trkpt lat="45.13336" lon="-81.44293"/>
+<trkpt lat="45.16227" lon="-81.49744"/>
+<trkpt lat="45.24166" lon="-81.65056"/>
+<trkpt lat="45.24289" lon="-81.65231"/>
+<trkpt lat="45.25331" lon="-81.66450"/>
+</trkseg></trk></gpx>
